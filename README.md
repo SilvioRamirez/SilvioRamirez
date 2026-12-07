@@ -6,7 +6,7 @@
 
 ## 👋 Sobre mí
 
-Soy desarrollador especializado en **Laravel**. Me gusta construir aplicaciones web limpias, mantenibles y bien testeadas.
+Soy desarrollador especializado en **Laravel**. Construyo aplicaciones web limpias, mantenibles, escalables, testeadas y con buen UI/UX.
 
 - 🔭 Actualmente trabajo en: **Nevora.app**
 - 🌱 Estoy aprendiendo: **React con Inertia**
