@@ -13,18 +13,29 @@ Soy desarrollador especializado en **Laravel**. Construyo aplicaciones web limpi
 - 💬 Pregúntame sobre: **Laravel, PHP, bases de datos, APIs**
 - ⚡ Dato curioso: **Soy Mecanógrafo**
 
-## 🚀 Proyectos y sitios en producción
+## 🚀 Proyectos y sistemas en producción
 
 ### Productos y plataformas
 | Proyecto | Enlace |
 | --- | --- |
-| **Nevora.app** | [nevora.app](https://nevora.app) |
 | **Grupo Nexa** | [gruponexa.app](https://gruponexa.app) |
-| **Optirango**  | [optirango.com](https://optirango.com) |
+| **Nevora.app** | [nevora.app](https://nevora.app) |
+| **Optirango** | [optirango.com](https://optirango.com) |
+
+### Sistemas y aplicaciones web
+| Sistema | Enlace |
+| --- | --- |
+| **Personas** | [personas.gruponexa.app](https://personas.gruponexa.app) |
+| **Tasas** | [tasas.gruponexa.app](https://tasas.gruponexa.app) |
+| **Previsión Las Américas** | [previsionlasamericas.gruponexa.app](https://previsionlasamericas.gruponexa.app) |
+| **Notify** | [notify.gruponexa.app](https://notify.gruponexa.app) |
+| **Zoho** | [zoho.gruponexa.app](https://zoho.gruponexa.app) |
 
 ### Portales institucionales
 | Proyecto | Enlace |
 | --- | --- |
+| **Concejo Municipal de Valera** | [concejomunicipaldevalera.com](https://concejomunicipaldevalera.com) |
+| **Concejo Municipal San Rafael de Carvajal** | [concejomunicipalsanrafaeldecarvajal.com](https://concejomunicipalsanrafaeldecarvajal.com) |
 | **Fundasalud Trujillo** | [thfundasaludtrujillo.com](https://thfundasaludtrujillo.com) |
 | **Juventud Trujillo** | [juventudtrujillo.com](https://juventudtrujillo.com) |
 | **Mercados Municipales Valera** | [mercadosmunicipalesvalera.com](https://mercadosmunicipalesvalera.com) |
@@ -34,6 +45,7 @@ Soy desarrollador especializado en **Laravel**. Construyo aplicaciones web limpi
 | Proyecto | Enlace |
 | --- | --- |
 | **Babel Valera** | [babelvalera.com](https://babelvalera.com) |
+| **Gilcori** | [gilcori.com](https://gilcori.com) |
 
 ## 🛠️ Tecnologías
 
