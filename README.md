@@ -18,26 +18,22 @@ Soy desarrollador especializado en **Laravel**. Construyo aplicaciones web limpi
 ### Productos y plataformas
 | Proyecto | Enlace |
 | --- | --- |
-| **Grupo Nexa** | [gruponexa.app](https://gruponexa.app) |
 | **Nevora.app** | [nevora.app](https://nevora.app) |
-| **Optirango** | [optirango.com](https://optirango.com) |
+| **Grupo Nexa** | [gruponexa.app](https://gruponexa.app) |
+| **Optirango**  | [optirango.com](https://optirango.com) |
 
 ### Portales institucionales
 | Proyecto | Enlace |
 | --- | --- |
-| **Concejo Municipal de Valera** | [concejomunicipaldevalera.com](https://concejomunicipaldevalera.com) |
-| **Concejo Municipal San Rafael de Carvajal** | [concejomunicipalsanrafaeldecarvajal.com](https://concejomunicipalsanrafaeldecarvajal.com) |
-| **Contraloría Estado Trujillo** | [contraloriaestadotrujillo.com](https://contraloriaestadotrujillo.com) |
 | **Fundasalud Trujillo** | [thfundasaludtrujillo.com](https://thfundasaludtrujillo.com) |
 | **Juventud Trujillo** | [juventudtrujillo.com](https://juventudtrujillo.com) |
 | **Mercados Municipales Valera** | [mercadosmunicipalesvalera.com](https://mercadosmunicipalesvalera.com) |
-| **Trujillo SISCLAP** | [trujillosisclap.com](https://trujillosisclap.com) |
+| **Trujillo SIGEFAT** | [trujillosisclap.com](https://trujillosisclap.com) |
 
 ### Otros sitios y clientes
 | Proyecto | Enlace |
 | --- | --- |
 | **Babel Valera** | [babelvalera.com](https://babelvalera.com) |
-| **Gilcori** | [gilcori.com](https://gilcori.com) |
 
 ## 🛠️ Tecnologías
 
