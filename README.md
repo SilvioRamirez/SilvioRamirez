@@ -8,10 +8,36 @@
 
 Soy desarrollador especializado en **Laravel**. Construyo aplicaciones web limpias, mantenibles, escalables, testeadas y con buen UI/UX.
 
-- 🔭 Actualmente trabajo en: **Nevora.app**
+- 🔭 Actualmente trabajo en: **Nevora.app** y **Grupo Nexa**
 - 🌱 Estoy aprendiendo: **React con Inertia**
 - 💬 Pregúntame sobre: **Laravel, PHP, bases de datos, APIs**
 - ⚡ Dato curioso: **Soy Mecanógrafo**
+
+## 🚀 Proyectos y sitios en producción
+
+### Productos y plataformas
+| Proyecto | Enlace |
+| --- | --- |
+| **Grupo Nexa** | [gruponexa.app](https://gruponexa.app) |
+| **Nevora.app** | [nevora.app](https://nevora.app) |
+| **Optirango** | [optirango.com](https://optirango.com) |
+
+### Portales institucionales
+| Proyecto | Enlace |
+| --- | --- |
+| **Concejo Municipal de Valera** | [concejomunicipaldevalera.com](https://concejomunicipaldevalera.com) |
+| **Concejo Municipal San Rafael de Carvajal** | [concejomunicipalsanrafaeldecarvajal.com](https://concejomunicipalsanrafaeldecarvajal.com) |
+| **Contraloría Estado Trujillo** | [contraloriaestadotrujillo.com](https://contraloriaestadotrujillo.com) |
+| **Fundasalud Trujillo** | [thfundasaludtrujillo.com](https://thfundasaludtrujillo.com) |
+| **Juventud Trujillo** | [juventudtrujillo.com](https://juventudtrujillo.com) |
+| **Mercados Municipales Valera** | [mercadosmunicipalesvalera.com](https://mercadosmunicipalesvalera.com) |
+| **Trujillo SISCLAP** | [trujillosisclap.com](https://trujillosisclap.com) |
+
+### Otros sitios y clientes
+| Proyecto | Enlace |
+| --- | --- |
+| **Babel Valera** | [babelvalera.com](https://babelvalera.com) |
+| **Gilcori** | [gilcori.com](https://gilcori.com) |
 
 ## 🛠️ Tecnologías
 
@@ -37,7 +63,7 @@ Soy desarrollador especializado en **Laravel**. Construyo aplicaciones web limpi
 ## 📫 Contacto
 
 <p align="center">
-  <a href="www.linkedin.com/in/silvio-ramirez-5660b1117"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/silvio-ramirez-5660b1117"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:silvio.ramirez.m@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <a href="https://gruponexa.app"><img src="https://img.shields.io/badge/Portafolio-000000?style=for-the-badge&logo=About.me&logoColor=white" /></a>
 </p>
